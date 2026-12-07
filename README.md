@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Krithick Kumar 👋
 
-<!--
-**bay-harbour-butcher-exe/bay-harbour-butcher-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | C# | MySQL | Web Development
 
-Here are some ideas to get you started:
+I'm an ECE graduate currently working in software development, with an interest in building practical applications and user-friendly web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Currently working with **C# and MySQL**
+- 🌐 Building websites using **HTML, CSS and JavaScript**
+- 🚀 Interested in software development and problem-solving
+- 📌 Check out my first independent project: [Weeknd Posters](https://jovial-churros-f07e55.netlify.app/)
+
+### Tech Stack
+
+- **Languages:** C#, HTML, CSS, JavaScript
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Visual Studio, VS Code
+
+### Featured Project
+
+**[Weeknd Posters](https://github.com/bay-harbour-butcher-exe/weeknd-posters)**
+
+A poster-shopping website built with HTML, CSS and JavaScript, featuring poster browsing and WhatsApp-based ordering.
+
+---
+
+*You are not your failures. You are what you do after them.*
